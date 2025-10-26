@@ -14,6 +14,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "491950036407-cch7c3893rno70tl6a046skisb5ql9vj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tochegando.motoboy",
+            "certificate_hash": "98ccc5f87f7adcaf0fe48f96e13c76d0d6b59493"
+          }
+        },
+        {
           "client_id": "491950036407-pe7vk4v2nuhrekdn0e8jh4uf72mhn16a.apps.googleusercontent.com",
           "client_type": 3
         }
