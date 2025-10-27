@@ -74,6 +74,12 @@ flutter {
 dependencies {
     coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.0.3'
     implementation 'com.android.support:multidex:1.0.3'
-    implementation platform('com.google.firebase:firebase-bom:31.4.0')
+
+    // Firebase - usa o BOM (versões automáticas e compatíveis)
+    implementation platform('com.google.firebase:firebase-bom:33.1.2')
+
+    // Firebase Authentication (login com e-mail, telefone, Google, etc)
+    implementation 'com.google.firebase:firebase-auth'
+
     implementation 'io.card:android-sdk:5.+'
 }
